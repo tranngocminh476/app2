@@ -27,9 +27,7 @@ Dự án được cấu hình với Gradle 8.9, Android Gradle Plugin 8.7.3, JDK
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-30 002602" src="https://github.com/user-attachments/assets/91d55a2d-1ee8-4324-bf5a-0542950c175d" />
 
-## Ảnh hỗ trợ
 
-Các ảnh 01, 03, 04 và 05 được chụp khi xem lại bản mã ban đầu trong VS Code. Bản Java hiện tại được sinh lại bằng AI Studio theo bước 2. Ảnh 08 là ảnh nhật ký Gradle thực tế, không phải cửa sổ Android Studio.
 ## Bước 5. Nộp lên GitHub
 
 Đã tải gói StudyNote.zip và các tài liệu lên repo app2 bằng giao diện GitHub. Mã nguồn và ảnh đầy đủ nằm trong gói ZIP.
