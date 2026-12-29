@@ -20,7 +20,7 @@ Dự án được cấu hình với Gradle 8.9, Android Gradle Plugin 8.7.3, JDK
 
 ![Kết quả build Gradle xem trong VS Code](images/08-gradle-build.png)
 
-Repo dự kiến nộp bài là https://github.com/tranngocminh476/app2. Bản dựng đã được commit cục bộ. Lần đẩy lên GitHub chưa thành công do lỗi xác thực của Git trên máy. Sau khi đẩy, mở thư mục gốc bằng Android Studio, đồng bộ Gradle và chọn thiết bị để chạy.
+Repo nộp bài là https://github.com/tranngocminh476/app2. Git trên máy gặp lỗi xác thực nên gói dự án và tài liệu đã được tải lên bằng giao diện GitHub. Tải StudyNote.zip, giải nén và mở thư mục StudyNote bằng Android Studio, đồng bộ Gradle và chọn thiết bị để chạy.
 
 ## Bước 4. Chạy thử
 
@@ -29,3 +29,8 @@ Máy ảo Android API 35 đã được chuẩn bị nhưng chưa khởi động 
 ## Ảnh hỗ trợ
 
 Các ảnh 01, 03, 04 và 05 được chụp khi xem lại bản mã ban đầu trong VS Code. Bản Java hiện tại được sinh lại bằng AI Studio theo bước 2. Ảnh 08 là ảnh nhật ký Gradle thực tế, không phải cửa sổ Android Studio.
+## Bước 5. Nộp lên GitHub
+
+Đã tải gói StudyNote.zip và các tài liệu lên repo app2 bằng giao diện GitHub. Mã nguồn và ảnh đầy đủ nằm trong gói ZIP.
+
+![Repo sau khi tải lên](images/09-github.png)

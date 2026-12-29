@@ -1,5 +1,8 @@
 # StudyNote
 
+**Tải [StudyNote.zip](StudyNote.zip) và giải nén** để lấy toàn bộ mã nguồn Android, APK và ảnh nhật ký. Các đường dẫn cấu trúc dưới đây tính từ thư mục StudyNote sau khi giải nén.
+
+
 ## Giới thiệu ý tưởng
 
 StudyNote là ứng dụng ghi chú học tập trên Android được phát triển bằng Java Android SDK thuần, hướng tới trải nghiệm gọn nhẹ, trực quan với giao diện tiếng Việt tông màu tím. Ứng dụng giúp người học lưu nhanh kiến thức theo từng môn học, tra cứu thuận tiện và quản lý các ghi chú quan trọng hoàn toàn ngoại tuyến trên thiết bị.
