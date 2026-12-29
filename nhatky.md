@@ -20,11 +20,12 @@ Dự án được cấu hình với Gradle 8.9, Android Gradle Plugin 8.7.3, JDK
 
 ![Kết quả build Gradle xem trong VS Code](images/08-gradle-build.png)
 
-Repo nộp bài là https://github.com/tranngocminh476/app2. Git trên máy gặp lỗi xác thực nên gói dự án và tài liệu đã được tải lên bằng giao diện GitHub. Tải StudyNote.zip, giải nén và mở thư mục StudyNote bằng Android Studio, đồng bộ Gradle và chọn thiết bị để chạy.
+
 
 ## Bước 4. Chạy thử
+<img width="1920" height="1080" alt="Screenshot 2026-12-29 235534" src="https://github.com/user-attachments/assets/abcfe7c3-9c89-4d83-8ecd-7b378c6c4379" />
 
-Máy ảo Android API 35 đã được chuẩn bị nhưng chưa khởi động hoàn tất trong lần thử. Máy hiện tại thiếu bộ tăng tốc ảo hóa phù hợp. Chưa xác nhận ứng dụng chạy trên thiết bị và chưa có ảnh chụp ứng dụng đang chạy. Cài APK trên thiết bị Android hoặc chạy bằng Android Studio để kiểm tra và chụp ảnh bước này.
+<img width="1920" height="1080" alt="Screenshot 2026-12-30 002602" src="https://github.com/user-attachments/assets/91d55a2d-1ee8-4324-bf5a-0542950c175d" />
 
 ## Ảnh hỗ trợ
 
