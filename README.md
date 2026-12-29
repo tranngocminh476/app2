@@ -74,11 +74,11 @@ SDK: minSdk 23, targetSdk 35, compileSdk 35
 
 ## Tác giả
 
-- Họ và tên:
+- Họ và tên: Trần Ngọc Minh
 
-- Mã sinh viên:
+- Mã sinh viên:K235480106050
 
-- Lớp:
+- Lớp:K59KTP.K01
 
 ## APK
 
